@@ -1,0 +1,13 @@
+stop_id,stop_name,stop_lat,stop_lon
+S1,Gare de Dakar,14.6720,-17.4330
+S2,Colobane,14.6890,-17.4470
+S3,Hann,14.7180,-17.4340
+S4,Thiaroye,14.7550,-17.3830
+S5,Rufisque,14.7160,-17.2730
+S6,Bargny,14.6960,-17.2280
+S7,Diamniadio,14.7220,-17.1840
+S8,Petersen,14.6740,-17.4400
+S9,Sandaga,14.6760,-17.4380
+S10,Liberte 6,14.7220,-17.4630
+S11,Grand Yoff,14.7390,-17.4560
+S12,Guediawaye,14.7690,-17.4080

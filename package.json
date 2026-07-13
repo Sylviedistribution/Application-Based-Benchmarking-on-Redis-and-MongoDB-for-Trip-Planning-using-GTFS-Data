@@ -1,0 +1,19 @@
+{
+  "name": "gtfs-redis-tripplanner",
+  "version": "1.0.0",
+  "description": "Application-based benchmarking of Redis and MongoDB for GTFS trip planning (Node.js)",
+  "type": "module",
+  "scripts": {
+    "ingest": "node src/ingest-redis.js",
+    "ingest:mongo": "node src/ingest-mongo.js",
+    "demo": "node src/queries.js",
+    "serve": "node src/server.js",
+    "bench": "node src/benchmark.js",
+    "export": "node src/export.js"
+  },
+  "dependencies": {
+    "csv-parse": "^5.5.6",
+    "mongodb": "^6.8.0",
+    "redis": "^4.7.0"
+  }
+}
